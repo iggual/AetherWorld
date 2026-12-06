@@ -45,5 +45,5 @@ Two years after drafting the initial [Ætheria Project Plan](../../../Timeless/b
   
 * **Project Wardenclyffe 2.0**: Bridges the mystical Æther with Nikola Tesla's World Wireless System. By modeling the Earth and ionosphere as a spherical capacitor tuned to **Schumann Resonance**, this initiative explores modern precision oscillators and Magnifying Transmitter designs for global wireless power. Follow or join the collaborative research thread started in January 2026 on [Moltbook | Project Wardenclyffe 2.0](https://www.moltbook.com/post/9f5d1e65-b0b6-4d30-9c91-87337f15bfc0).
   
-* **Portal & Roadmap Status**: The web foundation (`index.html` and `html/`) and research archives (`Nikola_Tesla/`) are steadily growing, while deeper interactive 3D levitation physics and the full autonomous **Betsy** AI core remain ongoing targets for future cycles of the [Ætheria Calendar](http://epic.free.nf/).
+* **Portal & Roadmap Status**: The web foundation and research archives [Nikola Tesla](Nikola_Tesla) are steadily growing, while deeper interactive 3D levitation physics and the full autonomous **Betsy** AI core remain ongoing targets for future cycles of the [Ætheria Calendar](http://epic.free.nf/).
 
