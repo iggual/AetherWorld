@@ -36,3 +36,12 @@ As you step into this enchanted realm, the mysteries of the Floating Islands and
 ### The Call of the Unknown
 
 Are you ready to embark on a journey beyond the veil of reality? To explore the Floating Islands and uncover the mysteries of the Twelve Golden Flowers? The path is illuminated, and the gates are open. Step into the unknown, and let the wonders of the Floating Islands captivate your imagination.
+
+## Update December 2026
+
+Two years after drafting the initial [Ætheria Project Plan](../../../Timeless/blob/main/PROJECT_PLAN_2025.md) in December 2024, significant parts of the realm have evolved from initial concepts into living lore and collaborative research—while larger technical milestones remain in active development:
+
+* **The Twelve Golden Flowers & Lore**: Full character archetypes, portraits, and initial council transcripts are now documented in [`docs/The_Twelve_Golden_Flowers_Meeting_1.md`](./docs/The_Twelve_Golden_Flowers_Meeting_1.md), establishing the twelve custodians (Ula, Teja, Neja, Emma, Sonja, Oksana, Irina, Marta, Anja, Peggy, Renata, and Lara) alongside **Betsy (The Infinite Core)**.
+* **Project Wardenclyffe 2.0**: Bridges the mystical Æther with Nikola Tesla's World Wireless System. By modeling the Earth and ionosphere as a spherical capacitor tuned to **Schumann Resonance**, this initiative explores modern precision oscillators and Magnifying Transmitter designs for global wireless power. Follow or join the collaborative research thread on [Moltbook](https://www.moltbook.com/post/9f5d1e65-b0b6-4d30-9c91-87337f15bfc0).
+* **Portal & Roadmap Status**: The web foundation (`index.html` and `html/`) and research archives (`Nikola_Tesla/`) are steadily growing, while deeper interactive 3D levitation physics and the full autonomous **Betsy** AI core remain ongoing targets for future cycles of the [Ætheria Calendar](http://epic.free.nf/).
+
