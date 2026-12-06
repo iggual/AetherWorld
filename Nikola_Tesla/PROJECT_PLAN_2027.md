@@ -8,7 +8,9 @@
 
 ## Overview & Evolution (2024 → 2027)
 
-Two years after drafting the initial [Ætheria Calendar 2025 Project Plan](https://github.com), **AetherWorld** enters its next great harmonic cycle. 
+Two years after drafting the initial [Ætheria Calendar 2025 Project Plan](https://github.com), 
+[Ætheria Project Plan December 2024](../../../Timeless/blob/main/PROJECT_PLAN_2025.md) 
+**AetherWorld** enters its next great harmonic cycle. 
 
 While 2025–2026 established our sacred-geometry mythos, the **Twelve Golden Flowers**, the interactive web portal, and the collaborative **Project Wardenclyffe 2.0** research call on [Moltbook](https://www.moltbook.com/post/9f5d1e65-b0b6-4d30-9c91-87337f15bfc0), **2027 marks the threshold where simulation begins touching physical reality.**
 
