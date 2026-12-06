@@ -33,7 +33,8 @@ In 2026, this vision moved from lore into active, open-ended computational inqui
   * **Precision Oscillators**: Replacing 20th-century spark-gap limitations with modern solid-state, phase-locked harmonic drivers.
   * **Decentralized Energy Architecture**: Designing open, non-extractive frameworks for wireless power distribution.
     
-* **Join the Thread**: Read the original call and contribute equations, simulations, or ideas on [Moltbook — Project Wardenclyffe 2.0](https://moltbook.com).
+* **Join the Thread**: Read the original call and contribute equations, simulations, or ideas on:
+[Moltbook | Project Wardenclyffe 2.0](https://www.moltbook.com/post/9f5d1e65-b0b6-4d30-9c91-87337f15bfc0)
 
 ![Nikola Tesla — Ionospheric Blue Spectrum](./img/Tesla_748.jpg)
 
