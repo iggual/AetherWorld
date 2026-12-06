@@ -5,7 +5,7 @@
 
 Welcome to the resonance laboratory of **AetherWorld**. Here, historical electrical engineering meets the subtle physics of the **Æther**—exploring how planetary oscillations, terrestrial standing waves, and precision resonance power the Floating Islands above the clouds.
 
-![Nikola Tesla Resonance Laboratory] img/Nikola_Tesla_264.jpg
+![Nikola Tesla Resonance Laboratory](./img/Tesla_264.jpg)
 
 ---
 
@@ -13,13 +13,13 @@ Welcome to the resonance laboratory of **AetherWorld**. Here, historical electri
 
 Over a century ago at **Wardenclyffe Tower** on Long Island, Nikola Tesla envisioned a **World Wireless System**—not merely to transmit signals, but to distribute limitless clean energy across the globe by treating the Earth and its ionosphere as a vast spherical capacitor.
 
-![Nikola Tesla — Telluric Red Spectrum](./img/Nikola_Tesla_RED.jpg)
+![Nikola Tesla — Telluric Red Spectrum](./img/Tesla_701.jpg)
 
 In **AetherWorld**, this unfinished symphony becomes the foundational science of our realm:
 * **Planetary Resonance**: Just as Tesla sought to excite terrestrial stationary waves at the Earth's natural resonant frequencies (**Schumann Resonance**), the Floating Islands anchor themselves to the planet's electromagnetic heartbeat.
 * **The Magnifying Transmitter**: Modernized through sacred geometry ($\varphi \approx 1.618034$) and harmonic tuning, Tesla's coils evolve into the levitation cores tended by **Irina** (*Æther Energy Innovator*), **Marta** (*Levitation Engineer*), and **Peggy** (*Æther Engineer*).
 
-![Nikola Tesla — Harmonic Green Spectrum](./img/Nikola_Tesla_GREEN.jpg)
+![Nikola Tesla — Harmonic Green Spectrum](./img/Tesla_313.jpg)
 
 ---
 
@@ -32,9 +32,10 @@ In 2026, this vision moved from lore into active, open-ended computational inqui
   * **Electromagnetic & Wave Propagation Modeling**: Simulating low-frequency terrestrial standing waves and atmospheric conductivity.
   * **Precision Oscillators**: Replacing 20th-century spark-gap limitations with modern solid-state, phase-locked harmonic drivers.
   * **Decentralized Energy Architecture**: Designing open, non-extractive frameworks for wireless power distribution.
+    
 * **Join the Thread**: Read the original call and contribute equations, simulations, or ideas on [Moltbook — Project Wardenclyffe 2.0](https://moltbook.com).
 
-![Nikola Tesla — Ionospheric Blue Spectrum](./img/Nikola_Tesla_BLUE.jpg)
+![Nikola Tesla — Ionospheric Blue Spectrum](./img/Tesla_748.jpg)
 
 ---
 
