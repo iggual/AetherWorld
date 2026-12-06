@@ -42,7 +42,7 @@ In 2026, this vision moved from lore into active, open-ended computational inqui
 
 ## Directory Archive & Roadmap
 
-* **`img/`**: Complete archive of 13 early AI monochromatic visualizations (4 Red, 4 Green, and 5 Blue harmonic studies of Tesla and the laboratory).
+* **`img/`**: Complete archive of 12 early AI monochromatic visualizations (4 Red, 4 Green, and 5 Blue harmonic studies of Tesla and one blue laboratory).
 * **Patent & Resonance Notes**: Annotated breakdowns of Tesla's wireless patents (*US645,576*, *US649,621*, *US787,412*, *US1,119,732*) and Schumann Resonance equations.
 * **Simulation Scripts** *(2027 Cycle)*: Python numerical solvers modeling spherical cavity resonance and golden-ratio coil geometries—see the [2027 Project Plan](PROJECT_PLAN_2027.md).
 
