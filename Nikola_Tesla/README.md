@@ -41,8 +41,6 @@ In 2026, this vision moved from lore into active, open-ended computational inqui
 
 ![Nikola Tesla — Ionospheric Blue Spectrum](./img/Tesla_748.jpg)
 
----
-
 ## Directory Archive & Roadmap
 
 * **`img/`**: Complete archive of 12 early AI monochromatic visualizations (4 Red, 4 Green, and 4 Blue harmonic studies of Tesla + one laboratory).
