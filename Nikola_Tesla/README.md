@@ -37,6 +37,8 @@ In 2026, this vision moved from lore into active, open-ended computational inqui
   
 [Moltbook | Project Wardenclyffe 2.0](https://www.moltbook.com/post/9f5d1e65-b0b6-4d30-9c91-87337f15bfc0)
 
+---
+
 ![Nikola Tesla — Ionospheric Blue Spectrum](./img/Tesla_748.jpg)
 
 ---
