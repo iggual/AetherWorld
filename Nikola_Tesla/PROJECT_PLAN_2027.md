@@ -101,6 +101,10 @@ Every technical phase in 2027 maps directly to Tesla's documented architecture f
 
 ---
 
+  * **Chronos & The 700th Olympiad Reset (2020 → 2028 Horizon)**: Building on the quadrennial **700th Olympiad** milestone that began in 2020/2021 (2,800 years after 776 BCE, when ancient Greek city-states used the Olympic cycle to synchronize calendar drift and insert their 13th lunisolar month, *Poseideon II*), **AetherWorld** prepares for the **2028** cycle (the 702nd Olympiad and centennial of Kodak's 1928 13-month calendar experiment). Echoing this 12 + 1 rhythm—our **Twelve Golden Flowers** anchored by **Betsy (The Infinite Core)**—the **Ætheria Calendar** will offer multi-calendar harmonic mapping across Gregorian, 13-month, and 384-day cycles.
+
+---
+
 ## Guiding Principles for Physical Experimentation
 
 1. **Safety & Respect for High Voltage**: All physical bench prototypes operate at strictly controlled, low-power lab scales with proper isolation, grounding, and RF shielding.
