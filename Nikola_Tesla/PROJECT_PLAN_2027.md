@@ -6,7 +6,7 @@
 
 ---
 
-## Overview & Evolution (2024 → 2027)
+## Overview & Evolution (2024 → 2028)
 
 Two years after drafting the initial [Ætheria Project Plan December 2024](../../../../Timeless/blob/main/PROJECT_PLAN_2025.md).
 **AetherWorld** enters its next great harmonic cycle. 
