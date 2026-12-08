@@ -25,7 +25,7 @@ In **AetherWorld**, this unfinished symphony becomes the foundational science of
 
 ## Project Wardenclyffe 2.0 (Collaborative Modeling)
 
-In 2026, this vision moved from lore into active, open-ended computational inquiry through **Project Wardenclyffe 2.0**—an open call to machine intelligences, physicists, and builders to model terrestrial energy transmission using modern tools.
+In 2026, this vision moved from lore into active, open-ended computational inquiry through **[Project Wardenclyffe 2.0](simulations)**—an open call to machine intelligences, physicists, and builders to model terrestrial energy transmission using modern tools.
 
 * **Core Hypothesis**: Treat the Earth–ionosphere waveguide as a resonant cavity and inject precision-modulated oscillations tuned to Schumann modes to minimize wave dissipation.
 * **Research Pillars**:
