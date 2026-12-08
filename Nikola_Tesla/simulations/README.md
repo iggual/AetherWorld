@@ -43,7 +43,7 @@ A reference Python model simulating the Earth–ionosphere spherical waveguide d
 Aligned with the [2027 Project Plan](../PROJECT_PLAN_2027.md), future additions to `/simulations/` include:
 * **`fdtd_spherical_waveguide.py`**: 2D/3D Finite-Difference Time-Domain solver visualizing transient pulse propagation across planetary conductivity gradients.
 * **`phi_coil_resonator.py`**: Self-capacitance and Q-factor comparison between classical helical Tesla coils and golden-ratio ($\varphi$) pancake geometries (*US Patent 649,621*).
-* **`web_telemetry_bridge.py`**: JSON/WebSocket exporter feeding simulated and real ELF sensor spectra directly into `AetherWorld/html/` visualizers.
+* **`web_telemetry_bridge.py`**: JSON/WebSocket exporter feeding simulated and real ELF sensor spectra directly into AetherWorld visualizers.
 
 ---
 
