@@ -1,4 +1,4 @@
-# Nikola Tesla & [Project Wardenclyffe 2.0](simulations/
+# Nikola Tesla & [Project Wardenclyffe 2.0](simulations)
 
 > *"If you want to find the secrets of the universe, think in terms of energy, frequency and vibration."*  
 > — **Nikola Tesla**
