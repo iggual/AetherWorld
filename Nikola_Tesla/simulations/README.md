@@ -2,7 +2,7 @@
 ### *Computational Probes into Planetary Resonance & the Æther*
 
 > *"The progressive development of man is vitally dependent on invention. It is the most important product of his creative brain."*  
-> — **Nikola Tesla**
+> — **[Nikola Tesla](../Nikola_Tesla)**
 
 Welcome to the computational workbench of **AetherWorld** (`Nikola_Tesla/simulations/`). This directory houses open-source numerical experiments exploring **Project Wardenclyffe 2.0**—bridging established Earth–ionosphere electrodynamics with speculative harmonic hypotheses inspired by Nikola Tesla's World Wireless System and the ongoing collaborative research thread on [Moltbook](https://www.moltbook.com/post/9f5d1e65-b0b6-4d30-9c91-87337f15bfc0).
 
