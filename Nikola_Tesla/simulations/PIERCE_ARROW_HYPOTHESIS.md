@@ -69,6 +69,13 @@ If attempting to model or physically reconstruct a 1930s tube-driven polyphase v
 
 ---
 
+### Historical Context: Tesla, Lee de Forest & the Audion Tube
+- **Documented Recognition (1919):** Nikola Tesla was well aware of Lee de Forest's control-grid triode (**Audion**, *US Patents 841,387 & 879,532*). In 1919 articles for *The Electrical Experimenter* and *Science and Invention*, Tesla praised the Audion both as *"one of the most sensitive electrical detecting apparatus for wave motion"* and as a vacuum-tube oscillator capable of generating pure sustained waveforms.
+- **Technical Relevance to the 12-Tube Inverter:** While Tesla's own 1890s tubes were unipolar/electrodeless discharge bulbs rather than grid-controlled switches, De Forest's triode—and the higher-power transmitting triodes and gas-filled thyratrons evolved from it by 1931—provided the exact regenerative feedback mechanism needed to lock onto shifting chassis-to-ground capacitance without manual retuning.
+- **Oral-History Note (Unverified):** In Petar Savo's later account of the 1931 Buffalo test run, Lee de Forest allegedly telephoned Savo weeks later to praise Tesla's car; however, no contemporary primary record verifies this call.
+
+---
+
 ## 6. Next Steps for AetherWorld Simulations
 
 * **Add a Polyphase Cycloconverter Stage (`pierce_arrow_vfd_sim.py`):** Couple the output of `KapanadzeSimulator` into a 12-switch three-phase PWM/commutator bridge driving a dynamic $d\text{-}q$ axis induction motor model.
