@@ -49,7 +49,7 @@ A lumped-element coupled resonator model simulating a compact, ground-referenced
 
 ---
 
-### 3. ehd_kelvin_tesla_sim.py *(In Development — see [COLD_STEAM_EHD_HYPOTHESIS.md](./COLD_STEAM_EHD_HYPOTHESIS.md))*
+### 3. ehd_kelvin_tesla_sim.py *(In Development — see [COLD STEAM EHD HYPOTHESIS](./COLD_STEAM_EHD_HYPOTHESIS.md))*
 
 An electrohydrodynamic (EHD) and thermodynamic model exploring a beltless high-voltage generator inspired by Nikola Tesla's 1935 fluid-stream design and Lord Kelvin's 1867 induction dropper.
 
@@ -59,7 +59,6 @@ An electrohydrodynamic (EHD) and thermodynamic model exploring a beltless high-v
   - **20-Stage Kelvin Induction Cascade**: Tracks self-exciting voltage multiplication as charged mist flows at high velocity (396–735 m/s) through dual columns of induction rings while enforcing Carnot and mechanical work limits (`W = q · ΔV`).
 - **Requirements**: Python 3.9+ with `numpy` and `scipy`.
 - **Quick Run**: `python ehd_kelvin_tesla_sim.py`
-- 
 
 ---
 
