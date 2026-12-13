@@ -4,13 +4,14 @@
 
 Most power plants burn fuel to create heat above room temperature. In 1900 and 1935, Nikola Tesla proposed the opposite approach: create a localized cold zone, and let normal surrounding air act as the heat source.
 
-This document explores a mechanical-electrical hypothesis that connects three simple ideas:
+This document explores a mechanical-electrical hypothesis that connects four simple steps:
 
-* **Temperature Difference Drives Flow:** A two-stage Tesla turbine operates between high pressure (which heats gas) and vacuum (which cools gas). When gas expands into a vacuum, its temperature drops below the surrounding air. Ambient warmth from the environment then heats the cold fluid, creating continuous vapor flow without burning fuel.
+* **Vacuum Threshold Starts the Cycle:** Before the machine can run, a starter pump must lower the chamber pressure below a specific threshold. At low pressure, the boiling point of the working fluid drops below room temperature. Once the system crosses this vacuum threshold, normal ambient heat is warm enough to boil the cold liquid into vapor.
+* **Temperature Difference Drives Flow:** A two-stage Tesla turbine operates between high pressure (which heats gas) and vacuum (which cools gas). Ambient warmth from the environment heats the cold fluid, creating continuous vapor flow without burning fuel.
 * **Cold Vapor Carries Electric Charge:** In a standard Van de Graaff generator, a rubber belt carries electric charge up to a metal dome. In Tesla’s 1935 design, a high-speed stream of cold water vapor replaces the rubber belt. Microscopic water droplets trap far more electric charge than dry air.
 * **Multi-Stage Induction Builds High Voltage:** As the charged cold mist moves through two columns of metal rings—working just like Lord Kelvin’s 1867 water-dropper generator—electrostatic induction separates positive and negative charges. This loop builds tens of millions of volts without moving solid belts or brushes.
 
-In short: an ambient temperature difference drives a cold vapor stream, and electrostatic induction converts that moving vapor into extreme high-voltage energy.
+In short: reaching a threshold vacuum lets ambient heat boil a cold fluid into fast-moving vapor, and electrostatic induction converts that vapor into extreme high-voltage energy.
 
 ### *Electrohydrodynamic Charge Transport, Pressure-Vacuum Expansion & High-Potential Generation*
 
