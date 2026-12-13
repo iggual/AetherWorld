@@ -35,7 +35,18 @@ A reference Python model simulating the Earth–ionosphere spherical waveguide d
   pip install numpy scipy
   python schumann_wardenclyffe_sim.py
   ```
+---
+### 2. kapanadze_resonator_sim.py
 
+A lumped-element coupled resonator model simulating a compact, ground-referenced Magnifying Transformer topology inspired by Tariel Kapanadze's apparatus.
+
+- **What It Computes**:
+  - **Coupled Primary–Collector Dynamics**: Solves the transient and steady-state ODEs of a pulsed high-voltage exciter ($L_1, C_1$) loosely coupled to a heavy-copper secondary resonator ($L_2, C_2$).
+  - **Earth-Ground Counterpoise Losses**: Quantifies RMS ground current, load voltage, and soil impedance dissipation ($R_{\text{gnd}}, L_{\text{gnd}}, C_{\text{gnd}}$) under strict classical energy conservation.
+  - **Parametric & $\varphi$-Telluric Sensitivity**: Provides an optional speculative toggle (`aether_mode=True`) to examine how parametric ground-capacitance modulation and Schumann-band harmonics affect collector resonance.
+- **Requirements**: Python 3.9+ with `numpy` and `scipy`.
+- **Quick Run**: `python kapanadze_resonator_sim.py`
+- 
 ---
 
 ## Roadmap for Upcoming Models (2027 Cycle)
