@@ -1,4 +1,4 @@
-# Kapanadze Coupled Resonator & Auto-Tune Simulation (`kapanadze_resonator_sim.py`)
+# Kapanadze Coupled Resonator & Auto-Tune Simulation (`kapanadze_resonator_sim_02.py`)
 
 ### *Compact Magnifying Transformer Dynamics, Soil Detuning & Regenerative Tracking*
 
@@ -57,7 +57,7 @@ To sustain resonance across changing terrain without manual retuning, the driver
 ## 5. Quick Start
 
 * **Install Dependencies:** `pip install numpy scipy`
-* **Run Simulation:** `python kapanadze_resonator_sim.py`
+* **Run Simulation:** `python kapanadze_resonator_sim_02.py`
 * **What It Outputs:** Compares post-shift RMS load voltage, dissipated ground power, and frequency lock between a **Fixed-Frequency Driver** and the **Closed-Loop Auto-Tuner** during a simulated transition from wet soil to dry sand.
 
 ---
