@@ -49,6 +49,20 @@ A lumped-element coupled resonator model simulating a compact, ground-referenced
 
 ---
 
+### 3. ehd_kelvin_tesla_sim.py *(In Development — see [COLD_STEAM_EHD_HYPOTHESIS.md](./COLD_STEAM_EHD_HYPOTHESIS.md))*
+
+An electrohydrodynamic (EHD) and thermodynamic model exploring a beltless high-voltage generator inspired by Nikola Tesla's 1935 fluid-stream design and Lord Kelvin's 1867 induction dropper.
+
+- **What It Computes**:
+  - **Vacuum-Priming Startup Threshold**: Solves the Clausius–Clapeyron saturation curve and starter-pump evacuation ODE to find when chamber pressure drops low enough (~2.3 kPa at 20 °C for water) for ambient warmth to flash-boil the working fluid.
+  - **Two-Phase Cold-Vapor Expansion**: Models adiabatic cooling across a coupled pressure–vacuum Tesla turbine stage, condensing vapor into charged micro-droplets that replace a mechanical Van de Graaff belt.
+  - **20-Stage Kelvin Induction Cascade**: Tracks self-exciting voltage multiplication as charged mist flows at high velocity (396–735 m/s) through dual columns of induction rings while enforcing Carnot and mechanical work limits (`W = q · ΔV`).
+- **Requirements**: Python 3.9+ with `numpy` and `scipy`.
+- **Quick Run**: `python ehd_kelvin_tesla_sim.py`
+- 
+
+---
+
 ## Roadmap for Upcoming Models (2027 Cycle)
 
 Aligned with the [2027 Project Plan](../PROJECT_PLAN_2027.md), future additions to `/simulations/` include:
