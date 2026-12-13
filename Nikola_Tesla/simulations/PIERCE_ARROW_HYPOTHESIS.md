@@ -30,7 +30,7 @@ Modern electric vehicles convert DC or high-frequency resonant energy into varia
 
 ---
 
-## 3. Direct Structural Relation to the Kapanadze Generator (`kapanadze_resonator_sim.py`)
+## 3. Direct Structural Relation to the [Kapanadze Generator](Kapanadze_Resonator.md) (`kapanadze_resonator_sim.py`)
 
 Both the **Kapanadze apparatus** and the **hypothetical Pierce-Arrow power unit** solve the exact same fundamental problem: *how to extract high-frequency resonant energy from a loosely coupled collector and step it down into usable, low-frequency industrial power.*
 
