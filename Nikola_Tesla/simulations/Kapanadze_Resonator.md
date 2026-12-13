@@ -68,6 +68,7 @@ To sustain resonance across changing terrain without manual retuning, the driver
 
 ## 6. Roadmap for Future Additions
 
-* **Soil Profile Sweeps:** Automate batch runs across wet clay, loam, dry sand, and bedrock counterpoise presets.
-* **2D Coupling & Q-Factor Heatmaps:** Visualize power transfer efficiency across magnetic coupling $k$ and soil resistance $R_{\text{gnd}}$.
-* **Web Telemetry Export:**
+- **Soil Profile Sweeps (Auto-Tune Stress Testing):** Automate batch runs across wet clay, loam, dry sand, and bedrock counterpoise presets—not to manually retune `f₁`, which `auto_tune=True` already handles, but to benchmark PLL lock-in speed, capture bandwidth limits, and `I² · R_gnd` soil dissipation under extreme impedance transitions.
+- **2D Coupling & Q-Factor Heatmaps:** Visualize power transfer efficiency across magnetic coupling `k` and soil resistance `R_gnd`.
+- **Web Telemetry Export:** Output time-series voltage, current, and frequency-lock traces as JSON for interactive browser visualization in AetherWorld.
+  
