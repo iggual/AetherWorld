@@ -49,7 +49,7 @@ A lumped-element coupled resonator model simulating a compact, ground-referenced
 
 ---
 
-### 3. ehd_kelvin_tesla_sim.py *(In Development — see [COLD STEAM EHD HYPOTHESIS](./COLD_STEAM_EHD_HYPOTHESIS.md))*
+### 3. ehd_kelvin_tesla_sim.py *(In Development — see [COLD STEAM EHD HYPOTHESIS](./COLD_STEAM_EHD_HYPOTHESIS.md)*
 
 An electrohydrodynamic (EHD) and thermodynamic model exploring a beltless high-voltage generator inspired by Nikola Tesla's 1935 fluid-stream design and Lord Kelvin's 1867 induction dropper.
 
