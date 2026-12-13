@@ -52,6 +52,10 @@ To sustain resonance across changing terrain without manual retuning, the driver
   * *Engineering Reality:* Early triode vacuum-tube circuits (such as Armstrong regenerative or Hartley oscillators) naturally self-tuned because the external antenna and ground impedance formed the frequency-determining tank itself. Modern self-oscillating **Royer / Mazzilli ZVS** and **PLL Class-E** solid-state drivers replicate this exact behavior with higher efficiency.
   * *Historical Note on the 1931 Pierce-Arrow:* While popular folklore claims Tesla powered a Pierce-Arrow sedan using a 12-tube receiver box and antenna, no primary patents, schematics, or lab notebooks substantiate the story; it remains unverified lore rather than documented engineering.
 
+### Historical Note: Transition from Spark Gaps to Regenerative Vacuum Tubes
+- **From Mechanical Breaks to Tube Oscillators:** Tesla's classic Magnifying Transmitters relied on rotary spark gaps and mercury-jet circuit controllers to pulse the primary (`L₁, C₁`). By 1919, Tesla explicitly recognized Lee de Forest's **Audion** triode in *The Electrical Experimenter* as a sensitive wave detector and continuous-wave oscillator.
+- **Why This Matters for Ground-Coupled Resonators:** Modern solid-state Kapanadze-style drivers (and `kapanadze_resonator_sim_02.py`'s zero-crossing PLL auto-tuner) solve soil-detuning (`C_gnd` drift) electronically—fulfilling the exact self-oscillating feedback role that grid-controlled vacuum tubes first introduced into high-frequency resonant circuits.
+
 ---
 
 ## 5. Quick Start
