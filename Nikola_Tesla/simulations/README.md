@@ -45,8 +45,8 @@ A lumped-element coupled resonator model simulating a compact, ground-referenced
   - **Earth-Ground Counterpoise Losses**: Quantifies RMS ground current, load voltage, and soil impedance dissipation ($R_{\text{gnd}}, L_{\text{gnd}}, C_{\text{gnd}}$) under strict classical energy conservation.
   - **Parametric & $\varphi$-Telluric Sensitivity**: Provides an optional speculative toggle (`aether_mode=True`) to examine how parametric ground-capacitance modulation and Schumann-band harmonics affect collector resonance.
 - **Requirements**: Python 3.9+ with `numpy` and `scipy`.
-- **Quick Run**: `python kapanadze_resonator_sim.py`
-- 
+- **Quick Run**: `python kapanadze_resonator_sim_02.py`
+
 ---
 
 ## Roadmap for Upcoming Models (2027 Cycle)
