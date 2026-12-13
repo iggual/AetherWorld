@@ -14,7 +14,7 @@ Because this repository sits at the crossroads of rigorous physics, historical p
 
 1. **Experimental & AI-Assisted Nature**: These scripts are speculative, AI-assisted research prototypes designed to test mathematical analogies and inspire collaborative inquiry—not peer-reviewed proof of wireless global power transfer.
 2. **Grounded Physics vs. Creative Hypotheses**:
-   * **Established Baseline**: Cavity eigenmodes, Q-factor atmospheric attenuation, and surface standing-wave profiles are modeled using classical electrodynamics and zonal spherical harmonics (Legendre polynomials $P_n(\cos\theta)$).
+   * **Established Baseline**: Cavity eigenmodes, Q-factor atmospheric attenuation, and surface standing-wave profiles are modeled using classical electrodynamics and zonal spherical harmonics (Legendre polynomials (Pₙ(cos θ), φ, L₁, C₁)
    * **Speculative Extensions**: Golden-ratio ($\varphi \approx 1.618034$) harmonic sidebands, high-Q terrestrial coupling, and Ætheric resonance analogs are explored as open theoretical hypotheses.
 3. **Speed of Light ($c$) Constant Note**: In standard relativistic electrodynamics and empirical Schumann Resonance measurements, electromagnetic waves propagate at or below the vacuum speed of light ($c \approx 2.998 \times 10^8\text{ m/s}$). While Nikola Tesla historically argued that longitudinal terrestrial impulses could exceed $c$—and alternative frameworks occasionally treat $c$ as a medium-dependent variable rather than a universal ceiling—these simulations anchor baseline cavity calculations to standard $c$ unless explicitly parameterized for comparative testing.
 
