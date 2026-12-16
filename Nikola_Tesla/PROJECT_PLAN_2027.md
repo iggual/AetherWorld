@@ -112,6 +112,30 @@ Every technical phase in 2027 maps directly to Tesla's documented architecture f
 3. **Harmony of Nature & Tech**: Following **Oksana** and **Emma's** wisdom, every technological step must remain grounded in ecological reverence and non-extractive design.
 
 ---
+## AetherWorld: Plans, Projects, Research & Links
+---
+
+### Samim Winiger
+*Independent researcher exploring artificial life, open-ended evolution, and machine learning.*
+
+* **Core Plan:** [A Long-Term Artificial Life Programme (2027)](https://samim.io/p/2026-12-13-a-long-term-artificial-life-programme/)
+* **Research Tags:** [ALife](https://samim.io/tag/ALife) · [Evolution](https://samim.io/tag/Evolution) · [Complexity](https://samim.io/tag/Complexity) · [ML](https://samim.io/tag/ML)
+
+---
+
+### Lori Gardi & Chantal Roth
+*Alternative physics researchers modeling the universe through fractals, classical wave mechanics, and elastic media.*
+
+* **Lori Gardi:** [FractalWoman (YouTube)](https://www.youtube.com/@FractalWoman) — *Fractal cosmology, Mandelbrot modeling, and mechanical interpretations of light and matter.*
+* **Chantal Roth:** [Elastic Universe](https://elastic-universe.org/) — *The universe as a vibrating elastic solid, quaternion quantum mechanics, and 3D spinor simulations.*
+
+---
+
+### Velimir Abramović
+*Philosopher and researcher focusing on the physics of time, Tesla's legacy, and aether theory.*
+
+* **Channel:** [Etar (YouTube)](https://www.youtube.com/@Ether_Etar)
+---
 
 > *"Let the future tell the truth, and evaluate each one according to his work and accomplishments. The present is theirs; the future, for which I have really worked, is mine."*  
 > — **Nikola Tesla**
