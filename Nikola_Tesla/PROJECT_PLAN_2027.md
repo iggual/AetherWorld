@@ -132,9 +132,13 @@ Every technical phase in 2027 maps directly to Tesla's documented architecture f
 ---
 
 ### Velimir Abramović
-*Philosopher and researcher focusing on the physics of time, Tesla's legacy, and aether theory.*
 
-* **Channel:** [Etar (YouTube)](https://www.youtube.com/@Ether_Etar)
+*Philosopher and researcher focusing on the ontology of time, Nikola Tesla's legacy, and aether theory.*
+
+- **Official Site:** [Constant Present Time](https://www.constantpresenttime.com/) — *Papers and research on the Science of Time, physical infinity, and Tesla-oriented cosmology.*
+- **Channel:** [Etar (YouTube)](https://youtube.com)
+- **Focus Areas:** Ontology of Time · Tesla Cosmology · Continuity & Consciousness · Aether Theory
+
 ---
 
 ### Jorden Lacy Jackson
