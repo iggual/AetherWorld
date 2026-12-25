@@ -137,5 +137,16 @@ Every technical phase in 2027 maps directly to Tesla's documented architecture f
 * **Channel:** [Etar (YouTube)](https://www.youtube.com/@Ether_Etar)
 ---
 
+### Jorden Lacy Jackson
+
+*Solarpunk artist, creative technologist, and writer exploring the lineage of scribes, coders, and record-keepers across time.*
+
+- **Institution:** [Old Ink Records](https://oldinkrecords.com) — *A solarpunk research, record-keeping, and worldbuilding institution bridging ancient archival traditions with speculative futures.*
+- **Archive & Field Notes:** [jordenlacyjackson.com](https://jordenlacyjackson.com)
+- **Focus Areas:** Solarpunk Worldbuilding · Record-Keeping · Creative Technology · Audio & Mythos
+
+---
+
+
 > *"Let the future tell the truth, and evaluate each one according to his work and accomplishments. The present is theirs; the future, for which I have really worked, is mine."*  
 > — **Nikola Tesla**
